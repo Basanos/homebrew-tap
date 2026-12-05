@@ -1,6 +1,6 @@
 cask "crucible" do
-  version "0.9.8"
-  sha256 "b11715720497aa9fc806db802668cc4f2b4946814cf417f7ab9c7a1c2c204221"
+  version "0.9.9"
+  sha256 "334140a6688fd757d812f0aba083a1c1f09314cbc0fa55ad9e0fdf422069bd9a"
 
   # Public download URL served by the Basanos download Worker (never the private
   # GitHub release asset, which is auth-gated). Version-PINNED route so url+sha256
